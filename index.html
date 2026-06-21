@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 응급실 대기시간 예측 서비스</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>🚑 AI 응급실 대기시간 예측 서비스</h1>
+</header>
+<section class="login">
+    <h2>로그인</h2>
+    <input type="email" placeholder="이메일">
+    <input type="password" placeholder="비밀번호">
+    <button>로그인</button>
+</section>
+<section class="location">
+    <h2>현재 위치</h2>
+    <button onclick="getLocation()">위치 확인</button>
+    <p id="locationText">위치를 확인해주세요.</p>
+</section>
+<section class="hospital-list">
+    <h2>주변 응급실</h2>
+    <div class="hospital">
+        <h3>서울대학교병원</h3>
+        <p>거리: 2.1km</p>
+        <p>혼잡도: 보통</p>
+        <p>예상 대기시간: 25분</p>
+    </div>
+    <div class="hospital recommended">
+        <h3>삼성서울병원 ⭐ 추천</h3>
+        <p>거리: 3.5km</p>
+        <p>혼잡도: 낮음</p>
+        <p>예상 대기시간: 10분</p>
+    </div>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
